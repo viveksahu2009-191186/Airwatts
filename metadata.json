@@ -1,0 +1,7 @@
+{
+  "name": "AirWatt AI - Airborne Turbine Control",
+  "description": "A sophisticated AI-driven dashboard for monitoring and optimizing airborne wind energy systems (AWES), featuring real-time telemetry, wind profile analysis, and predictive maintenance insights powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
